@@ -1,0 +1,1833 @@
+{
+  "version": 1,
+  "fullUnlockPriceLabel": "قیمت از فروشگاه",
+  "packs": [
+    {
+      "id": "pack_colors",
+      "category": "COLORS",
+      "titleFa": "رنگ‌های شاد با میلا",
+      "titleEn": "Happy Colors with Mila",
+      "descriptionFa": "شناخت رنگ‌های اصلی و بازی لمسی با میلای دو ساله",
+      "hostSister": "MILA",
+      "supporterSister": "RAHA",
+      "priceLabel": "۷۹,۰۰۰ تومان",
+      "isCore": true,
+      "stages": [
+        {
+          "id": "col_1",
+          "packId": "pack_colors",
+          "order": 1,
+          "titleFa": "رنگ‌های اول",
+          "titleEn": "First Colors",
+          "hostSister": "MILA",
+          "supporterSister": "RAHA",
+          "minAge": 2,
+          "maxAge": 4,
+          "isFree": true,
+          "maxStars": 3,
+          "introAudioKey": "vo_mila_colors_intro.ogg",
+          "introAnimPath": "flow_anims/mila_wave_colors.mp4",
+          "questions": [
+            {
+              "id": "col_1_q1",
+              "promptFa": "قرمز رو لمس کن!",
+              "promptEn": "Tap Red!",
+              "audioKey": "vo_mila_color_red.ogg",
+              "animPath": "flow_anims/mila_point_red.mp4",
+              "kind": "TAP_COLOR",
+              "targetId": "red",
+              "hintFa": "مثل توت‌فرنگی و سیب سرخ!",
+              "options": [
+                { "id": "red", "labelFa": "قرمز", "labelEn": "Red", "visualKey": "color_apple", "colorHex": "#E63946", "audioKey": "vo_color_red.ogg" },
+                { "id": "blue", "labelFa": "آبی", "labelEn": "Blue", "visualKey": "color_drop", "colorHex": "#2A85D0", "audioKey": "vo_color_blue.ogg" },
+                { "id": "yellow", "labelFa": "زرد", "labelEn": "Yellow", "visualKey": "color_sun", "colorHex": "#F4C430", "audioKey": "vo_color_yellow.ogg" }
+              ]
+            },
+            {
+              "id": "col_1_q2",
+              "promptFa": "آبی کجاست؟",
+              "promptEn": "Where is Blue?",
+              "audioKey": "vo_mila_color_blue.ogg",
+              "animPath": "flow_anims/mila_point_blue.mp4",
+              "kind": "TAP_COLOR",
+              "targetId": "blue",
+              "hintFa": "مثل آسمان قشنگ!",
+              "options": [
+                { "id": "green", "labelFa": "سبز", "labelEn": "Green", "visualKey": "color_leaf", "colorHex": "#3A9D5D", "audioKey": "vo_color_green.ogg" },
+                { "id": "blue", "labelFa": "آبی", "labelEn": "Blue", "visualKey": "color_drop", "colorHex": "#2A85D0", "audioKey": "vo_color_blue.ogg" },
+                { "id": "pink", "labelFa": "صورتی", "labelEn": "Pink", "visualKey": "color_heart", "colorHex": "#EA7AA0", "audioKey": "vo_color_pink.ogg" }
+              ]
+            },
+            {
+              "id": "col_1_q3",
+              "promptFa": "زرد آفتابی رو پیدا کن!",
+              "promptEn": "Find Sunny Yellow!",
+              "audioKey": "vo_mila_color_yellow.ogg",
+              "animPath": "flow_anims/mila_point_yellow.mp4",
+              "kind": "TAP_COLOR",
+              "targetId": "yellow",
+              "hintFa": "مثل خورشید مهربون!",
+              "options": [
+                { "id": "yellow", "labelFa": "زرد", "labelEn": "Yellow", "visualKey": "color_sun", "colorHex": "#F4C430", "audioKey": "vo_color_yellow.ogg" },
+                { "id": "purple", "labelFa": "بنفش", "labelEn": "Purple", "visualKey": "color_flower", "colorHex": "#845EC2", "audioKey": "vo_color_purple.ogg" },
+                { "id": "red", "labelFa": "قرمز", "labelEn": "Red", "visualKey": "color_apple", "colorHex": "#E63946", "audioKey": "vo_color_red.ogg" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "col_2",
+          "packId": "pack_colors",
+          "order": 2,
+          "titleFa": "رنگ‌های طبیعت",
+          "titleEn": "Nature Colors",
+          "hostSister": "MILA",
+          "supporterSister": "MINO",
+          "minAge": 2,
+          "maxAge": 4,
+          "isFree": false,
+          "maxStars": 3,
+          "introAudioKey": "vo_mila_colors_nature.ogg",
+          "introAnimPath": "flow_anims/mila_garden.mp4",
+          "questions": [
+            {
+              "id": "col_2_q1",
+              "promptFa": "رنگ سبز برگ رو بزن!",
+              "promptEn": "Tap Leaf Green!",
+              "audioKey": "vo_mila_color_green.ogg",
+              "animPath": "flow_anims/mila_leaf.mp4",
+              "kind": "TAP_COLOR",
+              "targetId": "green",
+              "hintFa": "مثل برگ‌های درخت!",
+              "options": [
+                { "id": "orange", "labelFa": "نارنجی", "labelEn": "Orange", "visualKey": "color_sun", "colorHex": "#F48430" },
+                { "id": "green", "labelFa": "سبز", "labelEn": "Green", "visualKey": "color_leaf", "colorHex": "#3A9D5D" },
+                { "id": "blue", "labelFa": "آبی", "labelEn": "Blue", "visualKey": "color_drop", "colorHex": "#2A85D0" }
+              ]
+            },
+            {
+              "id": "col_2_q2",
+              "promptFa": "نارنجی خوشمزه کدومه؟",
+              "promptEn": "Which one is Orange?",
+              "audioKey": "vo_mila_color_orange.ogg",
+              "animPath": "flow_anims/mila_orange.mp4",
+              "kind": "TAP_COLOR",
+              "targetId": "orange",
+              "hintFa": "مثل پرتقال و هویج!",
+              "options": [
+                { "id": "orange", "labelFa": "نارنجی", "labelEn": "Orange", "visualKey": "color_circle", "colorHex": "#F48430" },
+                { "id": "pink", "labelFa": "صورتی", "labelEn": "Pink", "visualKey": "color_heart", "colorHex": "#EA7AA0" },
+                { "id": "purple", "labelFa": "بنفش", "labelEn": "Purple", "visualKey": "color_flower", "colorHex": "#845EC2" }
+              ]
+            },
+            {
+              "id": "col_2_q3",
+              "promptFa": "قهوه‌ای شکلاتی رو پیدا کن!",
+              "promptEn": "Find Brown!",
+              "audioKey": "vo_mila_color_brown.ogg",
+              "animPath": "flow_anims/mila_brown.mp4",
+              "kind": "TAP_COLOR",
+              "targetId": "brown",
+              "hintFa": "مثل خرگوش کوچولوی میلا!",
+              "options": [
+                { "id": "yellow", "labelFa": "زرد", "labelEn": "Yellow", "visualKey": "color_sun", "colorHex": "#F4C430" },
+                { "id": "brown", "labelFa": "قهوه‌ای", "labelEn": "Brown", "visualKey": "color_circle", "colorHex": "#8D5B4C" },
+                { "id": "green", "labelFa": "سبز", "labelEn": "Green", "visualKey": "color_leaf", "colorHex": "#3A9D5D" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "col_3",
+          "packId": "pack_colors",
+          "order": 3,
+          "titleFa": "رنگ‌های پاستلی",
+          "titleEn": "Pastel Colors",
+          "hostSister": "MILA",
+          "supporterSister": "RAYA",
+          "minAge": 3,
+          "maxAge": 5,
+          "isFree": false,
+          "maxStars": 3,
+          "introAudioKey": "vo_mila_colors_pastel.ogg",
+          "introAnimPath": "flow_anims/mila_pastel.mp4",
+          "questions": [
+            {
+              "id": "col_3_q1",
+              "promptFa": "صورتی مثل لباس میلا!",
+              "promptEn": "Tap Pink!",
+              "audioKey": "vo_mila_color_pink.ogg",
+              "animPath": "flow_anims/mila_pink.mp4",
+              "kind": "TAP_COLOR",
+              "targetId": "pink",
+              "hintFa": "یک رنگ ملایم و شاد!",
+              "options": [
+                { "id": "pink", "labelFa": "صورتی", "labelEn": "Pink", "visualKey": "color_heart", "colorHex": "#EA7AA0" },
+                { "id": "blue", "labelFa": "آبی", "labelEn": "Blue", "visualKey": "color_drop", "colorHex": "#2A85D0" },
+                { "id": "green", "labelFa": "سبز", "labelEn": "Green", "visualKey": "color_leaf", "colorHex": "#3A9D5D" }
+              ]
+            },
+            {
+              "id": "col_3_q2",
+              "promptFa": "بنفش رو پیدا کن!",
+              "promptEn": "Find Purple!",
+              "audioKey": "vo_mila_color_purple.ogg",
+              "animPath": "flow_anims/mila_purple.mp4",
+              "kind": "TAP_COLOR",
+              "targetId": "purple",
+              "hintFa": "مثل گل‌های باغ!",
+              "options": [
+                { "id": "red", "labelFa": "قرمز", "labelEn": "Red", "visualKey": "color_apple", "colorHex": "#E63946" },
+                { "id": "purple", "labelFa": "بنفش", "labelEn": "Purple", "visualKey": "color_flower", "colorHex": "#845EC2" },
+                { "id": "yellow", "labelFa": "زرد", "labelEn": "Yellow", "visualKey": "color_sun", "colorHex": "#F4C430" }
+              ]
+            },
+            {
+              "id": "col_3_q3",
+              "promptFa": "فیروزه‌ای مثل کاپشن رها!",
+              "promptEn": "Tap Teal!",
+              "audioKey": "vo_mila_color_teal.ogg",
+              "animPath": "flow_anims/mila_teal.mp4",
+              "kind": "TAP_COLOR",
+              "targetId": "teal",
+              "hintFa": "بین آبی و سبز!",
+              "options": [
+                { "id": "orange", "labelFa": "نارنجی", "labelEn": "Orange", "visualKey": "color_sun", "colorHex": "#F48430" },
+                { "id": "teal", "labelFa": "فیروزه‌ای", "labelEn": "Teal", "visualKey": "color_drop", "colorHex": "#2B8A82" },
+                { "id": "brown", "labelFa": "قهوه‌ای", "labelEn": "Brown", "visualKey": "color_circle", "colorHex": "#8D5B4C" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "col_4",
+          "packId": "pack_colors",
+          "order": 4,
+          "titleFa": "رنگین‌کمان بزرگ",
+          "titleEn": "Big Rainbow",
+          "hostSister": "MILA",
+          "supporterSister": "RAHA",
+          "minAge": 3,
+          "maxAge": 6,
+          "isFree": false,
+          "maxStars": 3,
+          "introAudioKey": "vo_mila_rainbow.ogg",
+          "introAnimPath": "flow_anims/mila_rainbow.mp4",
+          "questions": [
+            {
+              "id": "col_4_q1",
+              "promptFa": "سفید برفی کدومه؟",
+              "promptEn": "Which is White?",
+              "audioKey": "vo_mila_color_white.ogg",
+              "animPath": "flow_anims/mila_white.mp4",
+              "kind": "TAP_COLOR",
+              "targetId": "white",
+              "hintFa": "مثل ابرهای پنبه ای!",
+              "options": [
+                { "id": "black", "labelFa": "سیاه", "labelEn": "Black", "visualKey": "color_circle", "colorHex": "#2B2D42" },
+                { "id": "white", "labelFa": "سفید", "labelEn": "White", "visualKey": "color_circle", "colorHex": "#FAF8F5" },
+                { "id": "red", "labelFa": "قرمز", "labelEn": "Red", "visualKey": "color_apple", "colorHex": "#E63946" }
+              ]
+            },
+            {
+              "id": "col_4_q2",
+              "promptFa": "مشکی رو بزن!",
+              "promptEn": "Tap Black!",
+              "audioKey": "vo_mila_color_black.ogg",
+              "animPath": "flow_anims/mila_black.mp4",
+              "kind": "TAP_COLOR",
+              "targetId": "black",
+              "hintFa": "مثل شب پر ستاره!",
+              "options": [
+                { "id": "black", "labelFa": "مشکی", "labelEn": "Black", "visualKey": "color_circle", "colorHex": "#2B2D42" },
+                { "id": "yellow", "labelFa": "زرد", "labelEn": "Yellow", "visualKey": "color_sun", "colorHex": "#F4C430" },
+                { "id": "pink", "labelFa": "صورتی", "labelEn": "Pink", "visualKey": "color_heart", "colorHex": "#EA7AA0" }
+              ]
+            },
+            {
+              "id": "col_4_q3",
+              "promptFa": "طلایی درخشان کجاست؟",
+              "promptEn": "Where is Gold?",
+              "audioKey": "vo_mila_color_gold.ogg",
+              "animPath": "flow_anims/mila_gold.mp4",
+              "kind": "TAP_COLOR",
+              "targetId": "gold",
+              "hintFa": "مثل ستاره روی لباس میلا!",
+              "options": [
+                { "id": "blue", "labelFa": "آبی", "labelEn": "Blue", "visualKey": "color_drop", "colorHex": "#2A85D0" },
+                { "id": "green", "labelFa": "سبز", "labelEn": "Green", "visualKey": "color_leaf", "colorHex": "#3A9D5D" },
+                { "id": "gold", "labelFa": "طلایی", "labelEn": "Gold", "visualKey": "color_sun", "colorHex": "#FFB830" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pack_numbers",
+      "category": "NUMBERS",
+      "titleFa": "شمارش با رایا",
+      "titleEn": "Counting with Raya",
+      "descriptionFa": "شمارش شیرین ۱ تا ۱۰ با دفترچه رنگارنگ رایا",
+      "hostSister": "RAYA",
+      "supporterSister": "MILA",
+      "priceLabel": "۸۹,۰۰۰ تومان",
+      "isCore": true,
+      "stages": [
+        {
+          "id": "num_1",
+          "packId": "pack_numbers",
+          "order": 1,
+          "titleFa": "اعداد ۱ تا ۳",
+          "titleEn": "Numbers 1 to 3",
+          "hostSister": "RAYA",
+          "supporterSister": "MILA",
+          "minAge": 3,
+          "maxAge": 5,
+          "isFree": true,
+          "maxStars": 3,
+          "introAudioKey": "vo_raya_num_1_3.ogg",
+          "introAnimPath": "flow_anims/raya_count_intro.mp4",
+          "questions": [
+            {
+              "id": "num_1_q1",
+              "promptFa": "کدام کارت ۱ ستاره دارد؟",
+              "promptEn": "Which card has 1 star?",
+              "audioKey": "vo_raya_find_1.ogg",
+              "animPath": "flow_anims/raya_num_1.mp4",
+              "kind": "COUNT_MATCH",
+              "targetId": "1",
+              "hintFa": "فقط یکی!",
+              "options": [
+                { "id": "1", "labelFa": "۱", "labelEn": "1", "visualKey": "count_stars", "count": 1, "colorHex": "#2F8573" },
+                { "id": "2", "labelFa": "۲", "labelEn": "2", "visualKey": "count_stars", "count": 2, "colorHex": "#E69F22" },
+                { "id": "3", "labelFa": "۳", "labelEn": "3", "visualKey": "count_stars", "count": 3, "colorHex": "#E06D8A" }
+              ]
+            },
+            {
+              "id": "num_1_q2",
+              "promptFa": "۲ ستاره رو بشمار و لمس کن!",
+              "promptEn": "Tap 2 stars!",
+              "audioKey": "vo_raya_find_2.ogg",
+              "animPath": "flow_anims/raya_num_2.mp4",
+              "kind": "COUNT_MATCH",
+              "targetId": "2",
+              "hintFa": "یک، دو!",
+              "options": [
+                { "id": "3", "labelFa": "۳", "labelEn": "3", "visualKey": "count_stars", "count": 3, "colorHex": "#E06D8A" },
+                { "id": "2", "labelFa": "۲", "labelEn": "2", "visualKey": "count_stars", "count": 2, "colorHex": "#2F8573" },
+                { "id": "1", "labelFa": "۱", "labelEn": "1", "visualKey": "count_stars", "count": 1, "colorHex": "#E69F22" }
+              ]
+            },
+            {
+              "id": "num_1_q3",
+              "promptFa": "کدام ۳ ستاره است؟",
+              "promptEn": "Which is 3 stars?",
+              "audioKey": "vo_raya_find_3.ogg",
+              "animPath": "flow_anims/raya_num_3.mp4",
+              "kind": "COUNT_MATCH",
+              "targetId": "3",
+              "hintFa": "یک، دو، سه!",
+              "options": [
+                { "id": "1", "labelFa": "۱", "labelEn": "1", "visualKey": "count_stars", "count": 1, "colorHex": "#3E7CB1" },
+                { "id": "3", "labelFa": "۳", "labelEn": "3", "visualKey": "count_stars", "count": 3, "colorHex": "#2F8573" },
+                { "id": "2", "labelFa": "۲", "labelEn": "2", "visualKey": "count_stars", "count": 2, "colorHex": "#E07A5F" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "num_2",
+          "packId": "pack_numbers",
+          "order": 2,
+          "titleFa": "اعداد ۴ تا ۶",
+          "titleEn": "Numbers 4 to 6",
+          "hostSister": "RAYA",
+          "supporterSister": "MINO",
+          "minAge": 3,
+          "maxAge": 6,
+          "isFree": false,
+          "maxStars": 3,
+          "introAudioKey": "vo_raya_num_4_6.ogg",
+          "introAnimPath": "flow_anims/raya_num_46.mp4",
+          "questions": [
+            {
+              "id": "num_2_q1",
+              "promptFa": "۴ تا دونه رو پیدا کن!",
+              "promptEn": "Find 4!",
+              "audioKey": "vo_raya_find_4.ogg",
+              "animPath": "flow_anims/raya_num_4.mp4",
+              "kind": "COUNT_MATCH",
+              "targetId": "4",
+              "hintFa": "یک، دو، سه، چهار!",
+              "options": [
+                { "id": "4", "labelFa": "۴", "labelEn": "4", "visualKey": "count_stars", "count": 4, "colorHex": "#2F8573" },
+                { "id": "5", "labelFa": "۵", "labelEn": "5", "visualKey": "count_stars", "count": 5, "colorHex": "#E69F22" },
+                { "id": "6", "labelFa": "۶", "labelEn": "6", "visualKey": "count_stars", "count": 6, "colorHex": "#3E7CB1" }
+              ]
+            },
+            {
+              "id": "num_2_q2",
+              "promptFa": "۵ ستاره درخشان کدومه؟",
+              "promptEn": "Tap 5 stars!",
+              "audioKey": "vo_raya_find_5.ogg",
+              "animPath": "flow_anims/raya_num_5.mp4",
+              "kind": "COUNT_MATCH",
+              "targetId": "5",
+              "hintFa": "مثل انگشت‌های یک دست!",
+              "options": [
+                { "id": "3", "labelFa": "۳", "labelEn": "3", "visualKey": "count_stars", "count": 3, "colorHex": "#E06D8A" },
+                { "id": "5", "labelFa": "۵", "labelEn": "5", "visualKey": "count_stars", "count": 5, "colorHex": "#2F8573" },
+                { "id": "4", "labelFa": "۴", "labelEn": "4", "visualKey": "count_stars", "count": 4, "colorHex": "#7B6BB5" }
+              ]
+            },
+            {
+              "id": "num_2_q3",
+              "promptFa": "۶ ستاره رو بشمار!",
+              "promptEn": "Count 6 stars!",
+              "audioKey": "vo_raya_find_6.ogg",
+              "animPath": "flow_anims/raya_num_6.mp4",
+              "kind": "COUNT_MATCH",
+              "targetId": "6",
+              "hintFa": "بیشتر از پنج تاست!",
+              "options": [
+                { "id": "6", "labelFa": "۶", "labelEn": "6", "visualKey": "count_stars", "count": 6, "colorHex": "#2F8573" },
+                { "id": "4", "labelFa": "۴", "labelEn": "4", "visualKey": "count_stars", "count": 4, "colorHex": "#E07A5F" },
+                { "id": "5", "labelFa": "۵", "labelEn": "5", "visualKey": "count_stars", "count": 5, "colorHex": "#E69F22" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "num_3",
+          "packId": "pack_numbers",
+          "order": 3,
+          "titleFa": "اعداد ۷ تا ۹",
+          "titleEn": "Numbers 7 to 9",
+          "hostSister": "RAYA",
+          "supporterSister": "RAHA",
+          "minAge": 4,
+          "maxAge": 6,
+          "isFree": false,
+          "maxStars": 3,
+          "introAudioKey": "vo_raya_num_7_9.ogg",
+          "introAnimPath": "flow_anims/raya_num_79.mp4",
+          "questions": [
+            {
+              "id": "num_3_q1",
+              "promptFa": "عدد ۷ رو پیدا کن!",
+              "promptEn": "Find 7!",
+              "audioKey": "vo_raya_find_7.ogg",
+              "animPath": "flow_anims/raya_num_7.mp4",
+              "kind": "COUNT_MATCH",
+              "targetId": "7",
+              "hintFa": "هفت مثل روزهای هفته!",
+              "options": [
+                { "id": "7", "labelFa": "۷", "labelEn": "7", "visualKey": "count_stars", "count": 7, "colorHex": "#2F8573" },
+                { "id": "8", "labelFa": "۸", "labelEn": "8", "visualKey": "count_stars", "count": 8, "colorHex": "#3E7CB1" },
+                { "id": "6", "labelFa": "۶", "labelEn": "6", "visualKey": "count_stars", "count": 6, "colorHex": "#E69F22" }
+              ]
+            },
+            {
+              "id": "num_3_q2",
+              "promptFa": "۸ ستاره کدومه؟",
+              "promptEn": "Which is 8?",
+              "audioKey": "vo_raya_find_8.ogg",
+              "animPath": "flow_anims/raya_num_8.mp4",
+              "kind": "COUNT_MATCH",
+              "targetId": "8",
+              "hintFa": "عدد هشت مثل کوه رو به پایین!",
+              "options": [
+                { "id": "9", "labelFa": "۹", "labelEn": "9", "visualKey": "count_stars", "count": 9, "colorHex": "#7B6BB5" },
+                { "id": "8", "labelFa": "۸", "labelEn": "8", "visualKey": "count_stars", "count": 8, "colorHex": "#2F8573" },
+                { "id": "7", "labelFa": "۷", "labelEn": "7", "visualKey": "count_stars", "count": 7, "colorHex": "#E06D8A" }
+              ]
+            },
+            {
+              "id": "num_3_q3",
+              "promptFa": "۹ تا رو انتخاب کن!",
+              "promptEn": "Choose 9!",
+              "audioKey": "vo_raya_find_9.ogg",
+              "animPath": "flow_anims/raya_num_9.mp4",
+              "kind": "COUNT_MATCH",
+              "targetId": "9",
+              "hintFa": "یک دونه قبل از ده!",
+              "options": [
+                { "id": "7", "labelFa": "۷", "labelEn": "7", "visualKey": "count_stars", "count": 7, "colorHex": "#E07A5F" },
+                { "id": "6", "labelFa": "۶", "labelEn": "6", "visualKey": "count_stars", "count": 6, "colorHex": "#3E7CB1" },
+                { "id": "9", "labelFa": "۹", "labelEn": "9", "visualKey": "count_stars", "count": 9, "colorHex": "#2F8573" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "num_4",
+          "packId": "pack_numbers",
+          "order": 4,
+          "titleFa": "جشن عدد ۱۰",
+          "titleEn": "Number 10 Party",
+          "hostSister": "RAYA",
+          "supporterSister": "MINO",
+          "minAge": 4,
+          "maxAge": 6,
+          "isFree": false,
+          "maxStars": 3,
+          "introAudioKey": "vo_raya_num_10.ogg",
+          "introAnimPath": "flow_anims/raya_num_10.mp4",
+          "questions": [
+            {
+              "id": "num_4_q1",
+              "promptFa": "عدد ۱۰ رو پیدا کن!",
+              "promptEn": "Find 10!",
+              "audioKey": "vo_raya_find_10.ogg",
+              "animPath": "flow_anims/raya_num_10_q.mp4",
+              "kind": "COUNT_MATCH",
+              "targetId": "10",
+              "hintFa": "ده مثل همه انگشت‌های دو دست!",
+              "options": [
+                { "id": "10", "labelFa": "۱۰", "labelEn": "10", "visualKey": "count_stars", "count": 10, "colorHex": "#2F8573" },
+                { "id": "8", "labelFa": "۸", "labelEn": "8", "visualKey": "count_stars", "count": 8, "colorHex": "#E69F22" },
+                { "id": "9", "labelFa": "۹", "labelEn": "9", "visualKey": "count_stars", "count": 9, "colorHex": "#E06D8A" }
+              ]
+            },
+            {
+              "id": "num_4_q2",
+              "promptFa": "بیشتر کدومه؟",
+              "promptEn": "Which is more?",
+              "audioKey": "vo_raya_more_5.ogg",
+              "animPath": "flow_anims/raya_compare.mp4",
+              "kind": "COUNT_MATCH",
+              "targetId": "7",
+              "hintFa": "هفت بیشتر از دو و چهاره!",
+              "options": [
+                { "id": "2", "labelFa": "۲", "labelEn": "2", "visualKey": "count_stars", "count": 2, "colorHex": "#3E7CB1" },
+                { "id": "7", "labelFa": "۷", "labelEn": "7", "visualKey": "count_stars", "count": 7, "colorHex": "#2F8573" },
+                { "id": "4", "labelFa": "۴", "labelEn": "4", "visualKey": "count_stars", "count": 4, "colorHex": "#E07A5F" }
+              ]
+            },
+            {
+              "id": "num_4_q3",
+              "promptFa": "کمتر کدومه؟",
+              "promptEn": "Which is fewer?",
+              "audioKey": "vo_raya_fewer.ogg",
+              "animPath": "flow_anims/raya_fewer.mp4",
+              "kind": "COUNT_MATCH",
+              "targetId": "2",
+              "hintFa": "دوتا از همه کمتره!",
+              "options": [
+                { "id": "5", "labelFa": "۵", "labelEn": "5", "visualKey": "count_stars", "count": 5, "colorHex": "#7B6BB5" },
+                { "id": "6", "labelFa": "۶", "labelEn": "6", "visualKey": "count_stars", "count": 6, "colorHex": "#E69F22" },
+                { "id": "2", "labelFa": "۲", "labelEn": "2", "visualKey": "count_stars", "count": 2, "colorHex": "#2F8573" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pack_alphabet",
+      "category": "ALPHABET_ANIMALS",
+      "titleFa": "الفبا و حیوانات",
+      "titleEn": "Alphabet & Animals",
+      "descriptionFa": "آشنایی با حروف شیرین فارسی و حیوانات دوست‌داشتنی با رایا",
+      "hostSister": "RAYA",
+      "supporterSister": "RAHA",
+      "priceLabel": "۸۹,۰۰۰ تومان",
+      "isCore": true,
+      "stages": [
+        {
+          "id": "alp_1",
+          "packId": "pack_alphabet",
+          "order": 1,
+          "titleFa": "آ، ب، پ",
+          "titleEn": "Alef, Be, Pe",
+          "hostSister": "RAYA",
+          "supporterSister": "RAHA",
+          "minAge": 3,
+          "maxAge": 6,
+          "isFree": true,
+          "maxStars": 3,
+          "introAudioKey": "vo_raya_alef_intro.ogg",
+          "introAnimPath": "flow_anims/raya_abc_intro.mp4",
+          "questions": [
+            {
+              "id": "alp_1_q1",
+              "promptFa": "«آ» مثل آهو! حرف آ رو بزن.",
+              "promptEn": "Tap Alef (آ)!",
+              "audioKey": "vo_raya_letter_alef.ogg",
+              "animPath": "flow_anims/raya_alef.mp4",
+              "kind": "LETTER_WORD",
+              "targetId": "alef",
+              "hintFa": "کلاه قشنگ روی سرش داره!",
+              "options": [
+                { "id": "alef", "labelFa": "آ", "labelEn": "آهو", "visualKey": "letter_card", "colorHex": "#E69F22" },
+                { "id": "be", "labelFa": "ب", "labelEn": "بره", "visualKey": "letter_card", "colorHex": "#2F8573" },
+                { "id": "pe", "labelFa": "پ", "labelEn": "پروانه", "visualKey": "letter_card", "colorHex": "#E06D8A" }
+              ]
+            },
+            {
+              "id": "alp_1_q2",
+              "promptFa": "«ب» مثل بره! کدام یک ب است؟",
+              "promptEn": "Find Be (ب)!",
+              "audioKey": "vo_raya_letter_be.ogg",
+              "animPath": "flow_anims/raya_be.mp4",
+              "kind": "LETTER_WORD",
+              "targetId": "be",
+              "hintFa": "یک نقطه زیرش داره!",
+              "options": [
+                { "id": "pe", "labelFa": "پ", "labelEn": "پروانه", "visualKey": "letter_card", "colorHex": "#7B6BB5" },
+                { "id": "be", "labelFa": "ب", "labelEn": "بره", "visualKey": "letter_card", "colorHex": "#2F8573" },
+                { "id": "alef", "labelFa": "آ", "labelEn": "آب", "visualKey": "letter_card", "colorHex": "#3E7CB1" }
+              ]
+            },
+            {
+              "id": "alp_1_q3",
+              "promptFa": "«پ» مثل پروانه! حرف پ کجاست؟",
+              "promptEn": "Tap Pe (پ)!",
+              "audioKey": "vo_raya_letter_pe.ogg",
+              "animPath": "flow_anims/raya_pe.mp4",
+              "kind": "LETTER_WORD",
+              "targetId": "pe",
+              "hintFa": "سه تا نقطه زیرش داره!",
+              "options": [
+                { "id": "te", "labelFa": "ت", "labelEn": "توت", "visualKey": "letter_card", "colorHex": "#E07A5F" },
+                { "id": "be", "labelFa": "ب", "labelEn": "برگ", "visualKey": "letter_card", "colorHex": "#2F8573" },
+                { "id": "pe", "labelFa": "پ", "labelEn": "پروانه", "visualKey": "letter_card", "colorHex": "#E06D8A" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "alp_2",
+          "packId": "pack_alphabet",
+          "order": 2,
+          "titleFa": "ت، س، ج",
+          "titleEn": "Te, Sin, Jim",
+          "hostSister": "RAYA",
+          "supporterSister": "MILA",
+          "minAge": 4,
+          "maxAge": 6,
+          "isFree": false,
+          "maxStars": 3,
+          "introAudioKey": "vo_raya_te_sin.ogg",
+          "introAnimPath": "flow_anims/raya_te_sin.mp4",
+          "questions": [
+            {
+              "id": "alp_2_q1",
+              "promptFa": "«ت» مثل توپ! حرف ت کدومه؟",
+              "promptEn": "Find Te (ت)!",
+              "audioKey": "vo_raya_letter_te.ogg",
+              "animPath": "flow_anims/raya_te.mp4",
+              "kind": "LETTER_WORD",
+              "targetId": "te",
+              "hintFa": "دو نقطه بالای سرش داره!",
+              "options": [
+                { "id": "te", "labelFa": "ت", "labelEn": "توپ", "visualKey": "letter_card", "colorHex": "#E06D8A" },
+                { "id": "sin", "labelFa": "س", "labelEn": "سیب", "visualKey": "letter_card", "colorHex": "#2F8573" },
+                { "id": "jim", "labelFa": "ج", "labelEn": "جوجه", "visualKey": "letter_card", "colorHex": "#E69F22" }
+              ]
+            },
+            {
+              "id": "alp_2_q2",
+              "promptFa": "«س» مثل سمور و سیب!",
+              "promptEn": "Tap Sin (س)!",
+              "audioKey": "vo_raya_letter_sin.ogg",
+              "animPath": "flow_anims/raya_sin.mp4",
+              "kind": "LETTER_WORD",
+              "targetId": "sin",
+              "hintFa": "سه تا دندانه داره!",
+              "options": [
+                { "id": "jim", "labelFa": "ج", "labelEn": "جوجه", "visualKey": "letter_card", "colorHex": "#E69F22" },
+                { "id": "sin", "labelFa": "س", "labelEn": "سیب", "visualKey": "letter_card", "colorHex": "#2F8573" },
+                { "id": "pe", "labelFa": "پ", "labelEn": "پنگوئن", "visualKey": "letter_card", "colorHex": "#3E7CB1" }
+              ]
+            },
+            {
+              "id": "alp_2_q3",
+              "promptFa": "«ج» مثل جوجه زرد!",
+              "promptEn": "Find Jim (ج)!",
+              "audioKey": "vo_raya_letter_jim.ogg",
+              "animPath": "flow_anims/raya_jim.mp4",
+              "kind": "LETTER_WORD",
+              "targetId": "jim",
+              "hintFa": "یک نقطه توی شکمش داره!",
+              "options": [
+                { "id": "be", "labelFa": "ب", "labelEn": "بادکنک", "visualKey": "letter_card", "colorHex": "#3E7CB1" },
+                { "id": "te", "labelFa": "ت", "labelEn": "لاک‌پشت", "visualKey": "letter_card", "colorHex": "#2F8573" },
+                { "id": "jim", "labelFa": "ج", "labelEn": "جوجه", "visualKey": "letter_card", "colorHex": "#E69F22" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "alp_3",
+          "packId": "pack_alphabet",
+          "order": 3,
+          "titleFa": "م، ن، گ",
+          "titleEn": "Mim, Nun, Gaf",
+          "hostSister": "RAYA",
+          "supporterSister": "MINO",
+          "minAge": 4,
+          "maxAge": 6,
+          "isFree": false,
+          "maxStars": 3,
+          "introAudioKey": "vo_raya_mim_nun.ogg",
+          "introAnimPath": "flow_anims/raya_mim.mp4",
+          "questions": [
+            {
+              "id": "alp_3_q1",
+              "promptFa": "«م» مثل میلا و ماهی!",
+              "promptEn": "Find Mim (م)!",
+              "audioKey": "vo_raya_letter_mim.ogg",
+              "animPath": "flow_anims/raya_mim_q.mp4",
+              "kind": "LETTER_WORD",
+              "targetId": "mim",
+              "hintFa": "اسم میلا و مینو باهاش شروع می‌شه!",
+              "options": [
+                { "id": "mim", "labelFa": "م", "labelEn": "ماهی", "visualKey": "letter_card", "colorHex": "#3E7CB1" },
+                { "id": "nun", "labelFa": "ن", "labelEn": "نان", "visualKey": "letter_card", "colorHex": "#E69F22" },
+                { "id": "gaf", "labelFa": "گ", "labelEn": "گربه", "visualKey": "letter_card", "colorHex": "#E06D8A" }
+              ]
+            },
+            {
+              "id": "alp_3_q2",
+              "promptFa": "«گ» مثل گربه ملوس!",
+              "promptEn": "Tap Gaf (گ)!",
+              "audioKey": "vo_raya_letter_gaf.ogg",
+              "animPath": "flow_anims/raya_gaf.mp4",
+              "kind": "LETTER_WORD",
+              "targetId": "gaf",
+              "hintFa": "دوتا خط روی سرش داره!",
+              "options": [
+                { "id": "nun", "labelFa": "ن", "labelEn": "نسیم", "visualKey": "letter_card", "colorHex": "#2F8573" },
+                { "id": "gaf", "labelFa": "گ", "labelEn": "گربه", "visualKey": "letter_card", "colorHex": "#E06D8A" },
+                { "id": "mim", "labelFa": "م", "labelEn": "ماه", "visualKey": "letter_card", "colorHex": "#7B6BB5" }
+              ]
+            },
+            {
+              "id": "alp_3_q3",
+              "promptFa": "«ن» مثل نان داغ!",
+              "promptEn": "Find Nun (ن)!",
+              "audioKey": "vo_raya_letter_nun.ogg",
+              "animPath": "flow_anims/raya_nun.mp4",
+              "kind": "LETTER_WORD",
+              "targetId": "nun",
+              "hintFa": "مثل یک کاسه با یک نقطه داخلش!",
+              "options": [
+                { "id": "alef", "labelFa": "آ", "labelEn": "آهو", "visualKey": "letter_card", "colorHex": "#E07A5F" },
+                { "id": "gaf", "labelFa": "گ", "labelEn": "گل", "visualKey": "letter_card", "colorHex": "#E06D8A" },
+                { "id": "nun", "labelFa": "ن", "labelEn": "نان", "visualKey": "letter_card", "colorHex": "#2F8573" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "alp_4",
+          "packId": "pack_alphabet",
+          "order": 4,
+          "titleFa": "حیوانات جنگل",
+          "titleEn": "Forest Friends",
+          "hostSister": "RAYA",
+          "supporterSister": "MILA",
+          "minAge": 3,
+          "maxAge": 6,
+          "isFree": false,
+          "maxStars": 3,
+          "introAudioKey": "vo_raya_animals.ogg",
+          "introAnimPath": "flow_anims/raya_animals.mp4",
+          "questions": [
+            {
+              "id": "alp_4_q1",
+              "promptFa": "حرف اول «شیر» چیه؟",
+              "promptEn": "First letter of Shir?",
+              "audioKey": "vo_raya_lion.ogg",
+              "animPath": "flow_anims/raya_lion.mp4",
+              "kind": "LETTER_WORD",
+              "targetId": "shin",
+              "hintFa": "سه تا نقطه بالای سرش داره!",
+              "options": [
+                { "id": "shin", "labelFa": "ش", "labelEn": "شیر", "visualKey": "letter_card", "colorHex": "#E69F22" },
+                { "id": "sin", "labelFa": "س", "labelEn": "سگ", "visualKey": "letter_card", "colorHex": "#3E7CB1" },
+                { "id": "pe", "labelFa": "پ", "labelEn": "پروانه", "visualKey": "letter_card", "colorHex": "#E06D8A" }
+              ]
+            },
+            {
+              "id": "alp_4_q2",
+              "promptFa": "حرف اول «خرگوش» چیه؟",
+              "promptEn": "First letter of Khargush?",
+              "audioKey": "vo_raya_rabbit.ogg",
+              "animPath": "flow_anims/raya_rabbit.mp4",
+              "kind": "LETTER_WORD",
+              "targetId": "khe",
+              "hintFa": "یک نقطه بالای سرش داره!",
+              "options": [
+                { "id": "jim", "labelFa": "ج", "labelEn": "جوجه", "visualKey": "letter_card", "colorHex": "#E69F22" },
+                { "id": "khe", "labelFa": "خ", "labelEn": "خرگوش", "visualKey": "letter_card", "colorHex": "#7B6BB5" },
+                { "id": "mim", "labelFa": "م", "labelEn": "ماهی", "visualKey": "letter_card", "colorHex": "#2F8573" }
+              ]
+            },
+            {
+              "id": "alp_4_q3",
+              "promptFa": "حرف اول «رها» چیه؟",
+              "promptEn": "First letter of Raha?",
+              "audioKey": "vo_raya_raha.ogg",
+              "animPath": "flow_anims/raya_re.mp4",
+              "kind": "LETTER_WORD",
+              "targetId": "re",
+              "hintFa": "اسم رایا و رها باهاش شروع می‌شه!",
+              "options": [
+                { "id": "re", "labelFa": "ر", "labelEn": "رها", "visualKey": "letter_card", "colorHex": "#2B8A82" },
+                { "id": "be", "labelFa": "ب", "labelEn": "بره", "visualKey": "letter_card", "colorHex": "#E07A5F" },
+                { "id": "nun", "labelFa": "ن", "labelEn": "نان", "visualKey": "letter_card", "colorHex": "#3E7CB1" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pack_english",
+      "category": "BASIC_ENGLISH",
+      "titleFa": "انگلیسی شیرین",
+      "titleEn": "Basic English",
+      "descriptionFa": "کلمات روزمره انگلیسی با تلفظ و تصویر ساده با رایا",
+      "hostSister": "RAYA",
+      "supporterSister": "RAHA",
+      "priceLabel": "۸۹,۰۰۰ تومان",
+      "isCore": true,
+      "stages": [
+        {
+          "id": "eng_1",
+          "packId": "pack_english",
+          "order": 1,
+          "titleFa": "میوه‌ها (Fruits)",
+          "titleEn": "Fruits",
+          "hostSister": "RAYA",
+          "supporterSister": "MILA",
+          "minAge": 3,
+          "maxAge": 6,
+          "isFree": false,
+          "maxStars": 3,
+          "introAudioKey": "vo_raya_eng_fruits.ogg",
+          "introAnimPath": "flow_anims/raya_fruits.mp4",
+          "questions": [
+            {
+              "id": "eng_1_q1",
+              "promptFa": "کدوم یکی Apple (سیب) هست؟",
+              "promptEn": "Tap Apple!",
+              "audioKey": "vo_eng_apple.ogg",
+              "animPath": "flow_anims/raya_apple.mp4",
+              "kind": "LETTER_WORD",
+              "targetId": "apple",
+              "hintFa": "یک میوه قرمز و ترد!",
+              "options": [
+                { "id": "apple", "labelFa": "سیب", "labelEn": "Apple", "visualKey": "color_apple", "colorHex": "#E63946" },
+                { "id": "sun", "labelFa": "خورشید", "labelEn": "Sun", "visualKey": "color_sun", "colorHex": "#F4C430" },
+                { "id": "leaf", "labelFa": "برگ", "labelEn": "Leaf", "visualKey": "color_leaf", "colorHex": "#3A9D5D" }
+              ]
+            },
+            {
+              "id": "eng_1_q2",
+              "promptFa": "کلمه Water (آب) کدومه؟",
+              "promptEn": "Find Water!",
+              "audioKey": "vo_eng_water.ogg",
+              "animPath": "flow_anims/raya_water.mp4",
+              "kind": "LETTER_WORD",
+              "targetId": "water",
+              "hintFa": "قطره آبی خنک!",
+              "options": [
+                { "id": "heart", "labelFa": "قلب", "labelEn": "Heart", "visualKey": "color_heart", "colorHex": "#EA7AA0" },
+                { "id": "water", "labelFa": "آب", "labelEn": "Water", "visualKey": "color_drop", "colorHex": "#2A85D0" },
+                { "id": "star", "labelFa": "ستاره", "labelEn": "Star", "visualKey": "star", "colorHex": "#FFB830" }
+              ]
+            },
+            {
+              "id": "eng_1_q3",
+              "promptFa": "Sun (خورشید) رو لمس کن!",
+              "promptEn": "Tap Sun!",
+              "audioKey": "vo_eng_sun.ogg",
+              "animPath": "flow_anims/raya_sun.mp4",
+              "kind": "LETTER_WORD",
+              "targetId": "sun",
+              "hintFa": "توی آسمان می‌درخشه!",
+              "options": [
+                { "id": "leaf", "labelFa": "برگ", "labelEn": "Leaf", "visualKey": "color_leaf", "colorHex": "#3A9D5D" },
+                { "id": "flower", "labelFa": "گل", "labelEn": "Flower", "visualKey": "color_flower", "colorHex": "#845EC2" },
+                { "id": "sun", "labelFa": "خورشید", "labelEn": "Sun", "visualKey": "color_sun", "colorHex": "#F4C430" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eng_2",
+          "packId": "pack_english",
+          "order": 2,
+          "titleFa": "سلام و ادب",
+          "titleEn": "Greetings",
+          "hostSister": "RAYA",
+          "supporterSister": "RAHA",
+          "minAge": 3,
+          "maxAge": 6,
+          "isFree": false,
+          "maxStars": 3,
+          "introAudioKey": "vo_raya_eng_hello.ogg",
+          "introAnimPath": "flow_anims/raya_hello.mp4",
+          "questions": [
+            {
+              "id": "eng_2_q1",
+              "promptFa": "«سلام» به انگلیسی چی می‌شه؟",
+              "promptEn": "How do you say Salam?",
+              "audioKey": "vo_eng_hello.ogg",
+              "animPath": "flow_anims/raya_hello_q.mp4",
+              "kind": "LETTER_WORD",
+              "targetId": "hello",
+              "hintFa": "وقتی دوستت رو می‌بینی می‌گی Hello!",
+              "options": [
+                { "id": "hello", "labelFa": "سلام", "labelEn": "Hello", "visualKey": "icon_wave", "colorHex": "#2F8573" },
+                { "id": "bye", "labelFa": "خداحافظ", "labelEn": "Bye", "visualKey": "icon_moon", "colorHex": "#7B6BB5" },
+                { "id": "yes", "labelFa": "بله", "labelEn": "Yes", "visualKey": "icon_check", "colorHex": "#E69F22" }
+              ]
+            },
+            {
+              "id": "eng_2_q2",
+              "promptFa": "«ممنون» به انگلیسی کدومه؟",
+              "promptEn": "Which means Thank you?",
+              "audioKey": "vo_eng_thanks.ogg",
+              "animPath": "flow_anims/raya_thanks.mp4",
+              "kind": "LETTER_WORD",
+              "targetId": "thanks",
+              "hintFa": "با قلب مهربون!",
+              "options": [
+                { "id": "no", "labelFa": "نه", "labelEn": "No", "visualKey": "icon_moon", "colorHex": "#E07A5F" },
+                { "id": "thanks", "labelFa": "ممنون", "labelEn": "Thank you", "visualKey": "color_heart", "colorHex": "#E06D8A" },
+                { "id": "hello", "labelFa": "سلام", "labelEn": "Hello", "visualKey": "icon_wave", "colorHex": "#3E7CB1" }
+              ]
+            },
+            {
+              "id": "eng_2_q3",
+              "promptFa": "«ستاره» به انگلیسی چیه؟",
+              "promptEn": "Find Star!",
+              "audioKey": "vo_eng_star.ogg",
+              "animPath": "flow_anims/raya_star.mp4",
+              "kind": "LETTER_WORD",
+              "targetId": "star",
+              "hintFa": "جایزه توی صندوق رها!",
+              "options": [
+                { "id": "star", "labelFa": "ستاره", "labelEn": "Star", "visualKey": "star", "colorHex": "#FFB830" },
+                { "id": "book", "labelFa": "کتاب", "labelEn": "Book", "visualKey": "icon_book", "colorHex": "#3E7CB1" },
+                { "id": "moon", "labelFa": "ماه", "labelEn": "Moon", "visualKey": "icon_moon", "colorHex": "#7B6BB5" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eng_3",
+          "packId": "pack_english",
+          "order": 3,
+          "titleFa": "حروف A B C",
+          "titleEn": "A B C Basics",
+          "hostSister": "RAYA",
+          "supporterSister": "MINO",
+          "minAge": 4,
+          "maxAge": 6,
+          "isFree": false,
+          "maxStars": 3,
+          "introAudioKey": "vo_raya_abc_en.ogg",
+          "introAnimPath": "flow_anims/raya_abc_en.mp4",
+          "questions": [
+            {
+              "id": "eng_3_q1",
+              "promptFa": "حرف A رو لمس کن!",
+              "promptEn": "Tap A!",
+              "audioKey": "vo_eng_a.ogg",
+              "animPath": "flow_anims/raya_a.mp4",
+              "kind": "LETTER_WORD",
+              "targetId": "A",
+              "hintFa": "A for Apple!",
+              "options": [
+                { "id": "A", "labelFa": "A", "labelEn": "Apple", "visualKey": "letter_card", "colorHex": "#E63946" },
+                { "id": "B", "labelFa": "B", "labelEn": "Ball", "visualKey": "letter_card", "colorHex": "#2A85D0" },
+                { "id": "C", "labelFa": "C", "labelEn": "Cat", "visualKey": "letter_card", "colorHex": "#E69F22" }
+              ]
+            },
+            {
+              "id": "eng_3_q2",
+              "promptFa": "حرف B کجاست؟",
+              "promptEn": "Find B!",
+              "audioKey": "vo_eng_b.ogg",
+              "animPath": "flow_anims/raya_b.mp4",
+              "kind": "LETTER_WORD",
+              "targetId": "B",
+              "hintFa": "B for Book!",
+              "options": [
+                { "id": "C", "labelFa": "C", "labelEn": "Cat", "visualKey": "letter_card", "colorHex": "#7B6BB5" },
+                { "id": "B", "labelFa": "B", "labelEn": "Book", "visualKey": "letter_card", "colorHex": "#2F8573" },
+                { "id": "D", "labelFa": "D", "labelEn": "Duck", "visualKey": "letter_card", "colorHex": "#E07A5F" }
+              ]
+            },
+            {
+              "id": "eng_3_q3",
+              "promptFa": "حرف C رو پیدا کن!",
+              "promptEn": "Tap C!",
+              "audioKey": "vo_eng_c.ogg",
+              "animPath": "flow_anims/raya_c.mp4",
+              "kind": "LETTER_WORD",
+              "targetId": "C",
+              "hintFa": "C for Cat!",
+              "options": [
+                { "id": "A", "labelFa": "A", "labelEn": "Apple", "visualKey": "letter_card", "colorHex": "#E63946" },
+                { "id": "D", "labelFa": "D", "labelEn": "Duck", "visualKey": "letter_card", "colorHex": "#3E7CB1" },
+                { "id": "C", "labelFa": "C", "labelEn": "Cat", "visualKey": "letter_card", "colorHex": "#E69F22" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eng_4",
+          "packId": "pack_english",
+          "order": 4,
+          "titleFa": "خانواده و خانه",
+          "titleEn": "Home & Family",
+          "hostSister": "RAYA",
+          "supporterSister": "RAHA",
+          "minAge": 4,
+          "maxAge": 6,
+          "isFree": false,
+          "maxStars": 3,
+          "introAudioKey": "vo_raya_home_en.ogg",
+          "introAnimPath": "flow_anims/raya_home_en.mp4",
+          "questions": [
+            {
+              "id": "eng_4_q1",
+              "promptFa": "«کتاب» به انگلیسی چی می‌شه؟",
+              "promptEn": "Tap Book!",
+              "audioKey": "vo_eng_book.ogg",
+              "animPath": "flow_anims/raya_book.mp4",
+              "kind": "LETTER_WORD",
+              "targetId": "book",
+              "hintFa": "همیشه توی دست رایاست!",
+              "options": [
+                { "id": "book", "labelFa": "کتاب", "labelEn": "Book", "visualKey": "icon_book", "colorHex": "#3E7CB1" },
+                { "id": "home", "labelFa": "خانه", "labelEn": "Home", "visualKey": "icon_home", "colorHex": "#E07A5F" },
+                { "id": "music", "labelFa": "موسیقی", "labelEn": "Music", "visualKey": "icon_music", "colorHex": "#7B6BB5" }
+              ]
+            },
+            {
+              "id": "eng_4_q2",
+              "promptFa": "Home یعنی چی؟",
+              "promptEn": "Find Home!",
+              "audioKey": "vo_eng_home.ogg",
+              "animPath": "flow_anims/raya_home.mp4",
+              "kind": "LETTER_WORD",
+              "targetId": "home",
+              "hintFa": "جایی که چهار خواهر زندگی می‌کنن!",
+              "options": [
+                { "id": "star", "labelFa": "ستاره", "labelEn": "Star", "visualKey": "star", "colorHex": "#FFB830" },
+                { "id": "home", "labelFa": "خانه", "labelEn": "Home", "visualKey": "icon_home", "colorHex": "#2F8573" },
+                { "id": "flower", "labelFa": "گل", "labelEn": "Flower", "visualKey": "color_flower", "colorHex": "#E06D8A" }
+              ]
+            },
+            {
+              "id": "eng_4_q3",
+              "promptFa": "Moon (ماه) کدومه؟",
+              "promptEn": "Tap Moon!",
+              "audioKey": "vo_eng_moon.ogg",
+              "animPath": "flow_anims/raya_moon.mp4",
+              "kind": "LETTER_WORD",
+              "targetId": "moon",
+              "hintFa": "شب‌ها توی آسمان می‌خنده!",
+              "options": [
+                { "id": "sun", "labelFa": "خورشید", "labelEn": "Sun", "visualKey": "color_sun", "colorHex": "#F4C430" },
+                { "id": "water", "labelFa": "آب", "labelEn": "Water", "visualKey": "color_drop", "colorHex": "#2A85D0" },
+                { "id": "moon", "labelFa": "ماه", "labelEn": "Moon", "visualKey": "icon_moon", "colorHex": "#7B6BB5" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pack_shapes",
+      "category": "SHAPES_SIZES",
+      "titleFa": "شکل‌ها و اندازه‌ها",
+      "titleEn": "Shapes & Sizes",
+      "descriptionFa": "چالش الگو، دایره، مربع و بزرگ‌وکوچک با مینو",
+      "hostSister": "MINO",
+      "supporterSister": "RAYA",
+      "priceLabel": "۶۹,۰۰۰ تومان",
+      "isCore": false,
+      "stages": [
+        {
+          "id": "shp_1",
+          "packId": "pack_shapes",
+          "order": 1,
+          "titleFa": "دایره و مربع",
+          "titleEn": "Circle & Square",
+          "hostSister": "MINO",
+          "supporterSister": "RAYA",
+          "minAge": 2,
+          "maxAge": 5,
+          "isFree": false,
+          "maxStars": 3,
+          "introAudioKey": "vo_mino_shapes_1.ogg",
+          "introAnimPath": "flow_anims/mino_shapes.mp4",
+          "questions": [
+            {
+              "id": "shp_1_q1",
+              "promptFa": "دایره گرد رو بزن!",
+              "promptEn": "Tap the Circle!",
+              "audioKey": "vo_mino_circle.ogg",
+              "animPath": "flow_anims/mino_circle.mp4",
+              "kind": "SHAPE_SIZE",
+              "targetId": "circle",
+              "hintFa": "مثل توپ گرده!",
+              "options": [
+                { "id": "circle", "labelFa": "دایره", "labelEn": "Circle", "visualKey": "shape_circle", "colorHex": "#E69F22" },
+                { "id": "square", "labelFa": "مربع", "labelEn": "Square", "visualKey": "shape_square", "colorHex": "#2F8573" },
+                { "id": "triangle", "labelFa": "مثلث", "labelEn": "Triangle", "visualKey": "shape_triangle", "colorHex": "#E06D8A" }
+              ]
+            },
+            {
+              "id": "shp_1_q2",
+              "promptFa": "مربع چهارگوش کجاست؟",
+              "promptEn": "Find the Square!",
+              "audioKey": "vo_mino_square.ogg",
+              "animPath": "flow_anims/mino_square.mp4",
+              "kind": "SHAPE_SIZE",
+              "targetId": "square",
+              "hintFa": "چهار تا ضلع برابر داره!",
+              "options": [
+                { "id": "triangle", "labelFa": "مثلث", "labelEn": "Triangle", "visualKey": "shape_triangle", "colorHex": "#7B6BB5" },
+                { "id": "square", "labelFa": "مربع", "labelEn": "Square", "visualKey": "shape_square", "colorHex": "#3E7CB1" },
+                { "id": "circle", "labelFa": "دایره", "labelEn": "Circle", "visualKey": "shape_circle", "colorHex": "#E69F22" }
+              ]
+            },
+            {
+              "id": "shp_1_q3",
+              "promptFa": "مثلث سه‌گوش کدومه؟",
+              "promptEn": "Tap the Triangle!",
+              "audioKey": "vo_mino_triangle.ogg",
+              "animPath": "flow_anims/mino_triangle.mp4",
+              "kind": "SHAPE_SIZE",
+              "targetId": "triangle",
+              "hintFa": "شبیه کلاه جشن تولده!",
+              "options": [
+                { "id": "circle", "labelFa": "دایره", "labelEn": "Circle", "visualKey": "shape_circle", "colorHex": "#E07A5F" },
+                { "id": "square", "labelFa": "مربع", "labelEn": "Square", "visualKey": "shape_square", "colorHex": "#2F8573" },
+                { "id": "triangle", "labelFa": "مثلث", "labelEn": "Triangle", "visualKey": "shape_triangle", "colorHex": "#7B6BB5" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "shp_2",
+          "packId": "pack_shapes",
+          "order": 2,
+          "titleFa": "بزرگ و کوچک",
+          "titleEn": "Big & Small",
+          "hostSister": "MINO",
+          "supporterSister": "MILA",
+          "minAge": 2,
+          "maxAge": 5,
+          "isFree": false,
+          "maxStars": 3,
+          "introAudioKey": "vo_mino_sizes.ogg",
+          "introAnimPath": "flow_anims/mino_sizes.mp4",
+          "questions": [
+            {
+              "id": "shp_2_q1",
+              "promptFa": "دایره بزرگ رو پیدا کن!",
+              "promptEn": "Find the Big Circle!",
+              "audioKey": "vo_mino_big.ogg",
+              "animPath": "flow_anims/mino_big.mp4",
+              "kind": "SHAPE_SIZE",
+              "targetId": "big",
+              "hintFa": "بزرگ‌تر از همه!",
+              "options": [
+                { "id": "small", "labelFa": "کوچک", "labelEn": "Small", "visualKey": "size_small", "colorHex": "#E06D8A" },
+                { "id": "big", "labelFa": "بزرگ", "labelEn": "Big", "visualKey": "size_big", "colorHex": "#E69F22" },
+                { "id": "tiny", "labelFa": "خیلی کوچک", "labelEn": "Tiny", "visualKey": "size_tiny", "colorHex": "#3E7CB1" }
+              ]
+            },
+            {
+              "id": "shp_2_q2",
+              "promptFa": "کدام شکل کوچکتره؟",
+              "promptEn": "Tap the Smallest!",
+              "audioKey": "vo_mino_small.ogg",
+              "animPath": "flow_anims/mino_small.mp4",
+              "kind": "SHAPE_SIZE",
+              "targetId": "tiny",
+              "hintFa": "کوچولو مثل میلا!",
+              "options": [
+                { "id": "big", "labelFa": "بزرگ", "labelEn": "Big", "visualKey": "size_big", "colorHex": "#2F8573" },
+                { "id": "tiny", "labelFa": "کوچولو", "labelEn": "Tiny", "visualKey": "size_tiny", "colorHex": "#E06D8A" },
+                { "id": "medium", "labelFa": "متوسط", "labelEn": "Medium", "visualKey": "size_small", "colorHex": "#7B6BB5" }
+              ]
+            },
+            {
+              "id": "shp_2_q3",
+              "promptFa": "ستاره بزرگ رو بزن!",
+              "promptEn": "Tap the Big Star!",
+              "audioKey": "vo_mino_big_star.ogg",
+              "animPath": "flow_anims/mino_big_star.mp4",
+              "kind": "SHAPE_SIZE",
+              "targetId": "big_star",
+              "hintFa": "درخشان‌ترین و بزرگ‌ترین!",
+              "options": [
+                { "id": "big_star", "labelFa": "بزرگ", "labelEn": "Big", "visualKey": "star", "colorHex": "#FFB830" },
+                { "id": "small_sq", "labelFa": "مربع", "labelEn": "Square", "visualKey": "shape_square", "colorHex": "#2F8573" },
+                { "id": "small_tr", "labelFa": "مثلث", "labelEn": "Triangle", "visualKey": "shape_triangle", "colorHex": "#E07A5F" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "shp_3",
+          "packId": "pack_shapes",
+          "order": 3,
+          "titleFa": "قلب و ستاره",
+          "titleEn": "Heart & Star",
+          "hostSister": "MINO",
+          "supporterSister": "RAHA",
+          "minAge": 3,
+          "maxAge": 6,
+          "isFree": false,
+          "maxStars": 3,
+          "introAudioKey": "vo_mino_heart_star.ogg",
+          "introAnimPath": "flow_anims/mino_heart.mp4",
+          "questions": [
+            {
+              "id": "shp_3_q1",
+              "promptFa": "شکل قلب رو لمس کن!",
+              "promptEn": "Tap the Heart!",
+              "audioKey": "vo_mino_heart.ogg",
+              "animPath": "flow_anims/mino_heart_q.mp4",
+              "kind": "SHAPE_SIZE",
+              "targetId": "heart",
+              "hintFa": "نشانه دوستی چهار خواهر!",
+              "options": [
+                { "id": "heart", "labelFa": "قلب", "labelEn": "Heart", "visualKey": "color_heart", "colorHex": "#E06D8A" },
+                { "id": "diamond", "labelFa": "لوزی", "labelEn": "Diamond", "visualKey": "shape_triangle", "colorHex": "#7B6BB5" },
+                { "id": "circle", "labelFa": "دایره", "labelEn": "Circle", "visualKey": "shape_circle", "colorHex": "#E69F22" }
+              ]
+            },
+            {
+              "id": "shp_3_q2",
+              "promptFa": "ستاره پنج‌پر کجاست؟",
+              "promptEn": "Find the Star!",
+              "audioKey": "vo_mino_star.ogg",
+              "animPath": "flow_anims/mino_star_q.mp4",
+              "kind": "SHAPE_SIZE",
+              "targetId": "star",
+              "hintFa": "همون که توی صندوق رهاست!",
+              "options": [
+                { "id": "square", "labelFa": "مربع", "labelEn": "Square", "visualKey": "shape_square", "colorHex": "#3E7CB1" },
+                { "id": "star", "labelFa": "ستاره", "labelEn": "Star", "visualKey": "star", "colorHex": "#FFB830" },
+                { "id": "circle", "labelFa": "دایره", "labelEn": "Circle", "visualKey": "shape_circle", "colorHex": "#2F8573" }
+              ]
+            },
+            {
+              "id": "shp_3_q3",
+              "promptFa": "گل چهاربرگ رو پیدا کن!",
+              "promptEn": "Tap the Flower!",
+              "audioKey": "vo_mino_flower.ogg",
+              "animPath": "flow_anims/mino_flower.mp4",
+              "kind": "SHAPE_SIZE",
+              "targetId": "flower",
+              "hintFa": "گل قشنگ باغچه!",
+              "options": [
+                { "id": "triangle", "labelFa": "مثلث", "labelEn": "Triangle", "visualKey": "shape_triangle", "colorHex": "#E07A5F" },
+                { "id": "circle", "labelFa": "دایره", "labelEn": "Circle", "visualKey": "shape_circle", "colorHex": "#E69F22" },
+                { "id": "flower", "labelFa": "گل", "labelEn": "Flower", "visualKey": "color_flower", "colorHex": "#7B6BB5" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "shp_4",
+          "packId": "pack_shapes",
+          "order": 4,
+          "titleFa": "چالش الگو",
+          "titleEn": "Pattern Challenge",
+          "hostSister": "MINO",
+          "supporterSister": "RAYA",
+          "minAge": 4,
+          "maxAge": 6,
+          "isFree": false,
+          "maxStars": 3,
+          "introAudioKey": "vo_mino_pattern.ogg",
+          "introAnimPath": "flow_anims/mino_pattern.mp4",
+          "questions": [
+            {
+              "id": "shp_4_q1",
+              "promptFa": "دایره، مربع، دایره، بعدی چیه؟",
+              "promptEn": "Circle, Square, Circle, ...?",
+              "audioKey": "vo_mino_pat_1.ogg",
+              "animPath": "flow_anims/mino_pat_1.mp4",
+              "kind": "SHAPE_SIZE",
+              "targetId": "square",
+              "hintFa": "یکی در میون عوض می‌شه!",
+              "options": [
+                { "id": "square", "labelFa": "مربع", "labelEn": "Square", "visualKey": "shape_square", "colorHex": "#2F8573" },
+                { "id": "circle", "labelFa": "دایره", "labelEn": "Circle", "visualKey": "shape_circle", "colorHex": "#E69F22" },
+                { "id": "star", "labelFa": "ستاره", "labelEn": "Star", "visualKey": "star", "colorHex": "#FFB830" }
+              ]
+            },
+            {
+              "id": "shp_4_q2",
+              "promptFa": "قلب، ستاره، قلب، بعدی چیه؟",
+              "promptEn": "Heart, Star, Heart, ...?",
+              "audioKey": "vo_mino_pat_2.ogg",
+              "animPath": "flow_anims/mino_pat_2.mp4",
+              "kind": "SHAPE_SIZE",
+              "targetId": "star",
+              "hintFa": "بعد از قلب همیشه ستاره میاد!",
+              "options": [
+                { "id": "heart", "labelFa": "قلب", "labelEn": "Heart", "visualKey": "color_heart", "colorHex": "#E06D8A" },
+                { "id": "star", "labelFa": "ستاره", "labelEn": "Star", "visualKey": "star", "colorHex": "#FFB830" },
+                { "id": "triangle", "labelFa": "مثلث", "labelEn": "Triangle", "visualKey": "shape_triangle", "colorHex": "#7B6BB5" }
+              ]
+            },
+            {
+              "id": "shp_4_q3",
+              "promptFa": "مثلث، دایره، مثلث، بعدی چیه؟",
+              "promptEn": "Triangle, Circle, Triangle, ...?",
+              "audioKey": "vo_mino_pat_3.ogg",
+              "animPath": "flow_anims/mino_pat_3.mp4",
+              "kind": "SHAPE_SIZE",
+              "targetId": "circle",
+              "hintFa": "شکل گرد رو بزن!",
+              "options": [
+                { "id": "square", "labelFa": "مربع", "labelEn": "Square", "visualKey": "shape_square", "colorHex": "#3E7CB1" },
+                { "id": "triangle", "labelFa": "مثلث", "labelEn": "Triangle", "visualKey": "shape_triangle", "colorHex": "#E07A5F" },
+                { "id": "circle", "labelFa": "دایره", "labelEn": "Circle", "visualKey": "shape_circle", "colorHex": "#E69F22" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pack_sounds",
+      "category": "ENV_SOUNDS",
+      "titleFa": "صداهای اطراف من",
+      "titleEn": "Environmental Sounds",
+      "descriptionFa": "گوش دادن دقیق و تشخیص صدای باران، موسیقی و طبیعت با بی‌سیم مینو",
+      "hostSister": "MINO",
+      "supporterSister": "MILA",
+      "priceLabel": "۶۹,۰۰۰ تومان",
+      "isCore": false,
+      "stages": [
+        {
+          "id": "snd_1",
+          "packId": "pack_sounds",
+          "order": 1,
+          "titleFa": "صدای آسمان",
+          "titleEn": "Sky Sounds",
+          "hostSister": "MINO",
+          "supporterSister": "MILA",
+          "minAge": 2,
+          "maxAge": 5,
+          "isFree": false,
+          "maxStars": 3,
+          "introAudioKey": "vo_mino_sky_sounds.ogg",
+          "introAnimPath": "flow_anims/mino_walkie.mp4",
+          "questions": [
+            {
+              "id": "snd_1_q1",
+              "promptFa": "چیک چیک! صدای باران کدومه؟",
+              "promptEn": "Which makes the Rain sound?",
+              "audioKey": "vo_sfx_rain.ogg",
+              "animPath": "flow_anims/mino_rain.mp4",
+              "kind": "SOUND_CHOICE",
+              "targetId": "rain",
+              "hintFa": "قطره آب از ابرها!",
+              "options": [
+                { "id": "rain", "labelFa": "باران", "labelEn": "Rain", "visualKey": "color_drop", "colorHex": "#2A85D0" },
+                { "id": "sun", "labelFa": "خورشید", "labelEn": "Sun", "visualKey": "color_sun", "colorHex": "#F4C430" },
+                { "id": "leaf", "labelFa": "برگ", "labelEn": "Leaf", "visualKey": "color_leaf", "colorHex": "#3A9D5D" }
+              ]
+            },
+            {
+              "id": "snd_1_q2",
+              "promptFa": "صدای باد توی برگ‌ها رو پیدا کن!",
+              "promptEn": "Find Wind in Leaves!",
+              "audioKey": "vo_sfx_wind.ogg",
+              "animPath": "flow_anims/mino_wind.mp4",
+              "kind": "SOUND_CHOICE",
+              "targetId": "leaf",
+              "hintFa": "خش خش برگ‌های سبز!",
+              "options": [
+                { "id": "moon", "labelFa": "ماه", "labelEn": "Moon", "visualKey": "icon_moon", "colorHex": "#7B6BB5" },
+                { "id": "leaf", "labelFa": "برگ", "labelEn": "Leaf", "visualKey": "color_leaf", "colorHex": "#3A9D5D" },
+                { "id": "music", "labelFa": "موسیقی", "labelEn": "Music", "visualKey": "icon_music", "colorHex": "#E06D8A" }
+              ]
+            },
+            {
+              "id": "snd_1_q3",
+              "promptFa": "صدای زنگ موسیقی شاد کدومه؟",
+              "promptEn": "Tap Music!",
+              "audioKey": "vo_sfx_music.ogg",
+              "animPath": "flow_anims/mino_music.mp4",
+              "kind": "SOUND_CHOICE",
+              "targetId": "music",
+              "hintFa": "بیا باهاش برقصیم!",
+              "options": [
+                { "id": "music", "labelFa": "موسیقی", "labelEn": "Music", "visualKey": "icon_music", "colorHex": "#E69F22" },
+                { "id": "book", "labelFa": "کتاب", "labelEn": "Book", "visualKey": "icon_book", "colorHex": "#3E7CB1" },
+                { "id": "home", "labelFa": "خانه", "labelEn": "Home", "visualKey": "icon_home", "colorHex": "#E07A5F" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "snd_2",
+          "packId": "pack_sounds",
+          "order": 2,
+          "titleFa": "صداهای خانه",
+          "titleEn": "Home Sounds",
+          "hostSister": "MINO",
+          "supporterSister": "RAHA",
+          "minAge": 3,
+          "maxAge": 6,
+          "isFree": false,
+          "maxStars": 3,
+          "introAudioKey": "vo_mino_home_sounds.ogg",
+          "introAnimPath": "flow_anims/mino_home_snd.mp4",
+          "questions": [
+            {
+              "id": "snd_2_q1",
+              "promptFa": "تیک تاک! ساعت بیداری کدومه؟",
+              "promptEn": "Find the Alarm Clock!",
+              "audioKey": "vo_sfx_clock.ogg",
+              "animPath": "flow_anims/mino_clock.mp4",
+              "kind": "SOUND_CHOICE",
+              "targetId": "alarm",
+              "hintFa": "صبح‌ها بیدارمون می‌کنه!",
+              "options": [
+                { "id": "alarm", "labelFa": "ساعت", "labelEn": "Clock", "visualKey": "icon_alarm", "colorHex": "#E07A5F" },
+                { "id": "drop", "labelFa": "آب", "labelEn": "Water", "visualKey": "color_drop", "colorHex": "#2A85D0" },
+                { "id": "heart", "labelFa": "قلب", "labelEn": "Heart", "visualKey": "color_heart", "colorHex": "#E06D8A" }
+              ]
+            },
+            {
+              "id": "snd_2_q2",
+              "promptFa": "صدای باز شدن آب شیر رو بزن!",
+              "promptEn": "Tap Water!",
+              "audioKey": "vo_sfx_water.ogg",
+              "animPath": "flow_anims/mino_tap_water.mp4",
+              "kind": "SOUND_CHOICE",
+              "targetId": "water",
+              "hintFa": "موقع شستن دست‌ها می‌شنویم!",
+              "options": [
+                { "id": "star", "labelFa": "ستاره", "labelEn": "Star", "visualKey": "star", "colorHex": "#FFB830" },
+                { "id": "water", "labelFa": "آب", "labelEn": "Water", "visualKey": "color_drop", "colorHex": "#2A85D0" },
+                { "id": "alarm", "labelFa": "ساعت", "labelEn": "Clock", "visualKey": "icon_alarm", "colorHex": "#7B6BB5" }
+              ]
+            },
+            {
+              "id": "snd_2_q3",
+              "promptFa": "صدای ورق زدن کتاب قصه کدومه؟",
+              "promptEn": "Tap the Storybook!",
+              "audioKey": "vo_sfx_book.ogg",
+              "animPath": "flow_anims/mino_book_snd.mp4",
+              "kind": "SOUND_CHOICE",
+              "targetId": "book",
+              "hintFa": "قبل از خواب قصه می‌خونیم!",
+              "options": [
+                { "id": "sun", "labelFa": "خورشید", "labelEn": "Sun", "visualKey": "color_sun", "colorHex": "#F4C430" },
+                { "id": "home", "labelFa": "خانه", "labelEn": "Home", "visualKey": "icon_home", "colorHex": "#2F8573" },
+                { "id": "book", "labelFa": "کتاب", "labelEn": "Book", "visualKey": "icon_book", "colorHex": "#3E7CB1" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "snd_3",
+          "packId": "pack_sounds",
+          "order": 3,
+          "titleFa": "صداهای خیابان",
+          "titleEn": "City Sounds",
+          "hostSister": "MINO",
+          "supporterSister": "RAYA",
+          "minAge": 3,
+          "maxAge": 6,
+          "isFree": false,
+          "maxStars": 3,
+          "introAudioKey": "vo_mino_city_sounds.ogg",
+          "introAnimPath": "flow_anims/mino_city.mp4",
+          "questions": [
+            {
+              "id": "snd_3_q1",
+              "promptFa": "بوق بوق! صدای ماشین کدومه؟",
+              "promptEn": "Find the Car!",
+              "audioKey": "vo_sfx_car.ogg",
+              "animPath": "flow_anims/mino_car.mp4",
+              "kind": "SOUND_CHOICE",
+              "targetId": "car",
+              "hintFa": "روی خیابان حرکت می‌کنه!",
+              "options": [
+                { "id": "car", "labelFa": "ماشین", "labelEn": "Car", "visualKey": "icon_car", "colorHex": "#E63946" },
+                { "id": "leaf", "labelFa": "برگ", "labelEn": "Leaf", "visualKey": "color_leaf", "colorHex": "#3A9D5D" },
+                { "id": "moon", "labelFa": "ماه", "labelEn": "Moon", "visualKey": "icon_moon", "colorHex": "#7B6BB5" }
+              ]
+            },
+            {
+              "id": "snd_3_q2",
+              "promptFa": "صدای شادی زنگ دوچرخه کدومه؟",
+              "promptEn": "Tap Music Bell!",
+              "audioKey": "vo_sfx_bell.ogg",
+              "animPath": "flow_anims/mino_bell.mp4",
+              "kind": "SOUND_CHOICE",
+              "targetId": "bell",
+              "hintFa": "دینگ دینگ!",
+              "options": [
+                { "id": "water", "labelFa": "آب", "labelEn": "Water", "visualKey": "color_drop", "colorHex": "#2A85D0" },
+                { "id": "bell", "labelFa": "زنگ", "labelEn": "Bell", "visualKey": "icon_music", "colorHex": "#E69F22" },
+                { "id": "book", "labelFa": "کتاب", "labelEn": "Book", "visualKey": "icon_book", "colorHex": "#2F8573" }
+              ]
+            },
+            {
+              "id": "snd_3_q3",
+              "promptFa": "صدای آرام شب رو انتخاب کن!",
+              "promptEn": "Choose Quiet Night!",
+              "audioKey": "vo_sfx_night.ogg",
+              "animPath": "flow_anims/mino_night.mp4",
+              "kind": "SOUND_CHOICE",
+              "targetId": "moon",
+              "hintFa": "وقتی ماه در آسمانه!",
+              "options": [
+                { "id": "car", "labelFa": "ماشین", "labelEn": "Car", "visualKey": "icon_car", "colorHex": "#E07A5F" },
+                { "id": "alarm", "labelFa": "ساعت", "labelEn": "Clock", "visualKey": "icon_alarm", "colorHex": "#E63946" },
+                { "id": "moon", "labelFa": "شب", "labelEn": "Night", "visualKey": "icon_moon", "colorHex": "#7B6BB5" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "snd_4",
+          "packId": "pack_sounds",
+          "order": 4,
+          "titleFa": "صداهای شاد",
+          "titleEn": "Happy Sounds",
+          "hostSister": "MINO",
+          "supporterSister": "RAHA",
+          "minAge": 3,
+          "maxAge": 6,
+          "isFree": false,
+          "maxStars": 3,
+          "introAudioKey": "vo_mino_happy_sounds.ogg",
+          "introAnimPath": "flow_anims/mino_happy_snd.mp4",
+          "questions": [
+            {
+              "id": "snd_4_q1",
+              "promptFa": "صدای کف زدن و جشن کدومه؟",
+              "promptEn": "Tap Celebration!",
+              "audioKey": "vo_sfx_cheer.ogg",
+              "animPath": "flow_anims/mino_cheer.mp4",
+              "kind": "SOUND_CHOICE",
+              "targetId": "star",
+              "hintFa": "وقتی ستاره می‌گیریم!",
+              "options": [
+                { "id": "star", "labelFa": "جشن", "labelEn": "Cheer", "visualKey": "star", "colorHex": "#FFB830" },
+                { "id": "rain", "labelFa": "باران", "labelEn": "Rain", "visualKey": "color_drop", "colorHex": "#2A85D0" },
+                { "id": "moon", "labelFa": "خواب", "labelEn": "Sleep", "visualKey": "icon_moon", "colorHex": "#7B6BB5" }
+              ]
+            },
+            {
+              "id": "snd_4_q2",
+              "promptFa": "صدای ساز و ترانه رو بزن!",
+              "promptEn": "Find the Song!",
+              "audioKey": "vo_sfx_song.ogg",
+              "animPath": "flow_anims/mino_song.mp4",
+              "kind": "SOUND_CHOICE",
+              "targetId": "music",
+              "hintFa": "نت موسیقی!",
+              "options": [
+                { "id": "home", "labelFa": "خانه", "labelEn": "Home", "visualKey": "icon_home", "colorHex": "#2F8573" },
+                { "id": "music", "labelFa": "ترانه", "labelEn": "Song", "visualKey": "icon_music", "colorHex": "#E06D8A" },
+                { "id": "book", "labelFa": "کتاب", "labelEn": "Book", "visualKey": "icon_book", "colorHex": "#3E7CB1" }
+              ]
+            },
+            {
+              "id": "snd_4_q3",
+              "promptFa": "صدای دست تکان دادن و سلام!",
+              "promptEn": "Tap Wave!",
+              "audioKey": "vo_sfx_wave.ogg",
+              "animPath": "flow_anims/mino_wave.mp4",
+              "kind": "SOUND_CHOICE",
+              "targetId": "wave",
+              "hintFa": "دست دوستانه!",
+              "options": [
+                { "id": "car", "labelFa": "ماشین", "labelEn": "Car", "visualKey": "icon_car", "colorHex": "#E07A5F" },
+                { "id": "alarm", "labelFa": "ساعت", "labelEn": "Clock", "visualKey": "icon_alarm", "colorHex": "#E69F22" },
+                { "id": "wave", "labelFa": "سلام", "labelEn": "Wave", "visualKey": "icon_wave", "colorHex": "#2B8A82" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pack_habits",
+      "category": "DAILY_HABITS",
+      "titleFa": "عادت‌های قهرمانانه",
+      "titleEn": "Daily Habits",
+      "descriptionFa": "مسواک، غذای سالم، خواب به‌موقع و مرتب کردن اسباب‌بازی با مینو",
+      "hostSister": "MINO",
+      "supporterSister": "RAHA",
+      "priceLabel": "۷۹,۰۰۰ تومان",
+      "isCore": false,
+      "stages": [
+        {
+          "id": "hab_1",
+          "packId": "pack_habits",
+          "order": 1,
+          "titleFa": "مسواک و بهداشت",
+          "titleEn": "Brushing & Clean",
+          "hostSister": "MINO",
+          "supporterSister": "RAHA",
+          "minAge": 2,
+          "maxAge": 6,
+          "isFree": false,
+          "maxStars": 3,
+          "introAudioKey": "vo_mino_brush.ogg",
+          "introAnimPath": "flow_anims/mino_brush.mp4",
+          "questions": [
+            {
+              "id": "hab_1_q1",
+              "promptFa": "برای دندان‌های درخشان چی لازمه؟",
+              "promptEn": "What cleans our teeth?",
+              "audioKey": "vo_habit_brush.ogg",
+              "animPath": "flow_anims/mino_teeth.mp4",
+              "kind": "HABIT_CHOICE",
+              "targetId": "brush",
+              "hintFa": "صبح و شب مسواک بزنیم!",
+              "options": [
+                { "id": "brush", "labelFa": "مسواک", "labelEn": "Clean", "visualKey": "icon_wash", "colorHex": "#2B8A82" },
+                { "id": "car", "labelFa": "ماشین", "labelEn": "Toy Car", "visualKey": "icon_car", "colorHex": "#E07A5F" },
+                { "id": "moon", "labelFa": "ماه", "labelEn": "Moon", "visualKey": "icon_moon", "colorHex": "#7B6BB5" }
+              ]
+            },
+            {
+              "id": "hab_1_q2",
+              "promptFa": "قبل از غذا دست‌هامون رو با چی بشوریم؟",
+              "promptEn": "Wash hands with...?",
+              "audioKey": "vo_habit_wash.ogg",
+              "animPath": "flow_anims/mino_wash.mp4",
+              "kind": "HABIT_CHOICE",
+              "targetId": "water",
+              "hintFa": "آب و صابون تمیز!",
+              "options": [
+                { "id": "book", "labelFa": "کتاب", "labelEn": "Book", "visualKey": "icon_book", "colorHex": "#3E7CB1" },
+                { "id": "water", "labelFa": "آب", "labelEn": "Water", "visualKey": "color_drop", "colorHex": "#2A85D0" },
+                { "id": "sun", "labelFa": "خورشید", "labelEn": "Sun", "visualKey": "color_sun", "colorHex": "#F4C430" }
+              ]
+            },
+            {
+              "id": "hab_1_q3",
+              "promptFa": "کی باید مسواک بزنیم؟",
+              "promptEn": "When do we brush?",
+              "audioKey": "vo_habit_night.ogg",
+              "animPath": "flow_anims/mino_night_brush.mp4",
+              "kind": "HABIT_CHOICE",
+              "targetId": "moon",
+              "hintFa": "قبل از خواب شب!",
+              "options": [
+                { "id": "car", "labelFa": "توی خیابان", "labelEn": "Outside", "visualKey": "icon_car", "colorHex": "#E63946" },
+                { "id": "music", "labelFa": "وسط بازی", "labelEn": "Playing", "visualKey": "icon_music", "colorHex": "#E69F22" },
+                { "id": "moon", "labelFa": "قبل خواب", "labelEn": "Bedtime", "visualKey": "icon_moon", "colorHex": "#7B6BB5" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hab_2",
+          "packId": "pack_habits",
+          "order": 2,
+          "titleFa": "بشقاب رنگارنگ",
+          "titleEn": "Healthy Eating",
+          "hostSister": "MINO",
+          "supporterSister": "MILA",
+          "minAge": 2,
+          "maxAge": 6,
+          "isFree": false,
+          "maxStars": 3,
+          "introAudioKey": "vo_mino_food.ogg",
+          "introAnimPath": "flow_anims/mino_food.mp4",
+          "questions": [
+            {
+              "id": "hab_2_q1",
+              "promptFa": "میوه سالم برای انرژی کدومه؟",
+              "promptEn": "Pick the healthy fruit!",
+              "audioKey": "vo_habit_apple.ogg",
+              "animPath": "flow_anims/mino_apple.mp4",
+              "kind": "HABIT_CHOICE",
+              "targetId": "apple",
+              "hintFa": "سیب قرمز خوشمزه!",
+              "options": [
+                { "id": "apple", "labelFa": "سیب", "labelEn": "Apple", "visualKey": "color_apple", "colorHex": "#E63946" },
+                { "id": "car", "labelFa": "ماشین", "labelEn": "Car", "visualKey": "icon_car", "colorHex": "#3E7CB1" },
+                { "id": "alarm", "labelFa": "ساعت", "labelEn": "Clock", "visualKey": "icon_alarm", "colorHex": "#E69F22" }
+              ]
+            },
+            {
+              "id": "hab_2_q2",
+              "promptFa": "وقتی تشنه می‌شیم چی بنوشیم؟",
+              "promptEn": "When thirsty, drink...?",
+              "audioKey": "vo_habit_water.ogg",
+              "animPath": "flow_anims/mino_drink.mp4",
+              "kind": "HABIT_CHOICE",
+              "targetId": "water",
+              "hintFa": "آب گوارا و خنک!",
+              "options": [
+                { "id": "leaf", "labelFa": "برگ", "labelEn": "Leaf", "visualKey": "color_leaf", "colorHex": "#3A9D5D" },
+                { "id": "water", "labelFa": "آب", "labelEn": "Water", "visualKey": "color_drop", "colorHex": "#2A85D0" },
+                { "id": "book", "labelFa": "کتاب", "labelEn": "Book", "visualKey": "icon_book", "colorHex": "#7B6BB5" }
+              ]
+            },
+            {
+              "id": "hab_2_q3",
+              "promptFa": "سبزیجات سبز کمک می‌کنن قوی بشیم!",
+              "promptEn": "Tap the green leaf!",
+              "audioKey": "vo_habit_greens.ogg",
+              "animPath": "flow_anims/mino_greens.mp4",
+              "kind": "HABIT_CHOICE",
+              "targetId": "leaf",
+              "hintFa": "مثل برگ سبز!",
+              "options": [
+                { "id": "moon", "labelFa": "ماه", "labelEn": "Moon", "visualKey": "icon_moon", "colorHex": "#7B6BB5" },
+                { "id": "music", "labelFa": "ساز", "labelEn": "Music", "visualKey": "icon_music", "colorHex": "#E06D8A" },
+                { "id": "leaf", "labelFa": "سبزیجات", "labelEn": "Greens", "visualKey": "color_leaf", "colorHex": "#3A9D5D" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hab_3",
+          "packId": "pack_habits",
+          "order": 3,
+          "titleFa": "زمان خواب شیرین",
+          "titleEn": "Bedtime Routine",
+          "hostSister": "MINO",
+          "supporterSister": "RAHA",
+          "minAge": 2,
+          "maxAge": 6,
+          "isFree": false,
+          "maxStars": 3,
+          "introAudioKey": "vo_mino_bedtime.ogg",
+          "introAnimPath": "flow_anims/mino_bedtime.mp4",
+          "questions": [
+            {
+              "id": "hab_3_q1",
+              "promptFa": "قبل خواب با مامان و بابا چی بخونیم؟",
+              "promptEn": "Read before bed?",
+              "audioKey": "vo_habit_story.ogg",
+              "animPath": "flow_anims/mino_story.mp4",
+              "kind": "HABIT_CHOICE",
+              "targetId": "book",
+              "hintFa": "یک کتاب قصه آروم!",
+              "options": [
+                { "id": "book", "labelFa": "کتاب قصه", "labelEn": "Story", "visualKey": "icon_book", "colorHex": "#3E7CB1" },
+                { "id": "car", "labelFa": "ماشین بازی", "labelEn": "Race", "visualKey": "icon_car", "colorHex": "#E63946" },
+                { "id": "alarm", "labelFa": "زنگ بیداری", "labelEn": "Alarm", "visualKey": "icon_alarm", "colorHex": "#E69F22" }
+              ]
+            },
+            {
+              "id": "hab_3_q2",
+              "promptFa": "وقتی خوابمون میاد چی توی آسمانه؟",
+              "promptEn": "In the sky at bedtime?",
+              "audioKey": "vo_habit_moon.ogg",
+              "animPath": "flow_anims/mino_moon.mp4",
+              "kind": "HABIT_CHOICE",
+              "targetId": "moon",
+              "hintFa": "ماه قشنگ شب!",
+              "options": [
+                { "id": "sun", "labelFa": "خورشید", "labelEn": "Sun", "visualKey": "color_sun", "colorHex": "#F4C430" },
+                { "id": "moon", "labelFa": "ماه", "labelEn": "Moon", "visualKey": "icon_moon", "colorHex": "#7B6BB5" },
+                { "id": "leaf", "labelFa": "برگ", "labelEn": "Leaf", "visualKey": "color_leaf", "colorHex": "#3A9D5D" }
+              ]
+            },
+            {
+              "id": "hab_3_q3",
+              "promptFa": "صبح با صدای چی بیدار می‌شیم؟",
+              "promptEn": "Wake up with...?",
+              "audioKey": "vo_habit_morning.ogg",
+              "animPath": "flow_anims/mino_morning.mp4",
+              "kind": "HABIT_CHOICE",
+              "targetId": "sun",
+              "hintFa": "نور خورشید مهربون!",
+              "options": [
+                { "id": "moon", "labelFa": "ماه", "labelEn": "Moon", "visualKey": "icon_moon", "colorHex": "#7B6BB5" },
+                { "id": "drop", "labelFa": "باران", "labelEn": "Rain", "visualKey": "color_drop", "colorHex": "#2A85D0" },
+                { "id": "sun", "labelFa": "خورشید", "labelEn": "Sun", "visualKey": "color_sun", "colorHex": "#F4C430" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hab_4",
+          "packId": "pack_habits",
+          "order": 4,
+          "titleFa": "کمک و مهربانی",
+          "titleEn": "Kindness & Tidy",
+          "hostSister": "MINO",
+          "supporterSister": "RAHA",
+          "minAge": 3,
+          "maxAge": 6,
+          "isFree": false,
+          "maxStars": 3,
+          "introAudioKey": "vo_mino_kindness.ogg",
+          "introAnimPath": "flow_anims/mino_kindness.mp4",
+          "questions": [
+            {
+              "id": "hab_4_q1",
+              "promptFa": "مرتب کردن خانه با کمک خواهرها چه حسی داره؟",
+              "promptEn": "Helping feels like...?",
+              "audioKey": "vo_habit_kind.ogg",
+              "animPath": "flow_anims/mino_kind_q.mp4",
+              "kind": "HABIT_CHOICE",
+              "targetId": "heart",
+              "hintFa": "همه خوشحال می‌شن!",
+              "options": [
+                { "id": "heart", "labelFa": "مهربانی", "labelEn": "Love", "visualKey": "color_heart", "colorHex": "#E06D8A" },
+                { "id": "alarm", "labelFa": "عجله", "labelEn": "Rush", "visualKey": "icon_alarm", "colorHex": "#E07A5F" },
+                { "id": "car", "labelFa": "شلوغی", "labelEn": "Noise", "visualKey": "icon_car", "colorHex": "#3E7CB1" }
+              ]
+            },
+            {
+              "id": "hab_4_q2",
+              "promptFa": "بعد بازی، اسباب‌بازی‌ها رو کجا بذاریم؟",
+              "promptEn": "Where do toys go?",
+              "audioKey": "vo_habit_tidy.ogg",
+              "animPath": "flow_anims/mino_tidy.mp4",
+              "kind": "HABIT_CHOICE",
+              "targetId": "home",
+              "hintFa": "سر جای خودشون در خانه!",
+              "options": [
+                { "id": "drop", "labelFa": "توی آب", "labelEn": "Water", "visualKey": "color_drop", "colorHex": "#2A85D0" },
+                { "id": "home", "labelFa": "سر جاشون", "labelEn": "In Place", "visualKey": "icon_home", "colorHex": "#2F8573" },
+                { "id": "moon", "labelFa": "بیرون", "labelEn": "Outside", "visualKey": "icon_moon", "colorHex": "#7B6BB5" }
+              ]
+            },
+            {
+              "id": "hab_4_q3",
+              "promptFa": "وقتی کمک می‌کنیم چی می‌گیریم؟",
+              "promptEn": "Reward for kindness?",
+              "audioKey": "vo_habit_star.ogg",
+              "animPath": "flow_anims/mino_reward.mp4",
+              "kind": "HABIT_CHOICE",
+              "targetId": "star",
+              "hintFa": "ستاره درخشان رها!",
+              "options": [
+                { "id": "alarm", "labelFa": "ساعت", "labelEn": "Clock", "visualKey": "icon_alarm", "colorHex": "#E07A5F" },
+                { "id": "book", "labelFa": "کتاب", "labelEn": "Book", "visualKey": "icon_book", "colorHex": "#3E7CB1" },
+                { "id": "star", "labelFa": "ستاره", "labelEn": "Star", "visualKey": "star", "colorHex": "#FFB830" }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
